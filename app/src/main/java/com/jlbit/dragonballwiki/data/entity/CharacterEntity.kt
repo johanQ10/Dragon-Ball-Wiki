@@ -1,0 +1,17 @@
+package com.jlbit.dragonballwiki.data.entity
+
+import com.google.gson.annotations.SerializedName
+
+data class CharacterEntity(
+    @SerializedName("id") val id: Int,
+    @SerializedName("name") val name: String?,
+    @SerializedName("image") val image: String?,
+    @SerializedName("ki") val ki: String?,
+    @SerializedName("maxKi") val maxKi: String?,
+    @SerializedName("race") val race: String?,
+    @SerializedName("gender") val gender: String?,
+    @SerializedName("description") val description: String?,
+    @SerializedName("affiliation") val affiliation: String?,
+    @SerializedName("originPlanet") val originPlanetEntity: List<PlanetEntity>?,
+    @SerializedName("transformations") val transformationEntities: List<TransformationEntity>?
+)
