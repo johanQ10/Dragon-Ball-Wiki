@@ -1,16 +1,22 @@
 # Gradle files
+.gradle
 .gradle/
 build/
 
 # Local configuration file (sdk path, etc)
+/local.properties
 local.properties
 
 # Log/OS Files
 *.log
 
 # Android Studio generated files and folders
+/build
+/captures
 captures/
+.externalNativeBuild
 .externalNativeBuild/
+.cxx
 .cxx/
 *.aab
 *.apk
@@ -19,6 +25,13 @@ output-metadata.json
 # IntelliJ
 *.iml
 .idea/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
 misc.xml
 deploymentTargetDropDown.xml
 render.experimental.xml
